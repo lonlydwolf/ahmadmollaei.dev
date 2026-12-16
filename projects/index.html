@@ -107,7 +107,7 @@
             <span class="about-section-num">03.</span>Projects
           </h2>
           <p class="text-muted font-monospace small">
-            What I'm working on now, and the learning projects that led here.
+            AI-assisted learning, model experiments and developer tools.
           </p>
         </div>
 
@@ -121,7 +121,7 @@
 
         <div class="row g-4">
           <!-- Faculty -->
-          <div class="col-md-6">
+          <div class="col-12" id="faculty">
             <div class="card h-100 proj-card p-4">
               <div class="card-body d-flex flex-column p-0">
                 <div
@@ -156,13 +156,24 @@
                     </a>
                   </div>
                 </div>
-                <p class="small flex-grow-1 proj-desc">
-                  Seven AI skills I use for my own coursework, with separate
-                  roles for course planning, teaching, assessment, research and
-                  build review. Course records keep plans, assignments and
-                  results across sessions. It grew out of GeminiSensei: I moved
-                  from building a standalone tutoring app to designing the
-                  learning workflow I actually use. Personal-use beta.
+                <p class="small proj-desc">
+                  Building on <a class="proj-link d-inline" href="#geminisensei">GeminiSensei</a>,
+                  I developed seven AI skills to plan programming
+                  courses, practice concepts and review code. Each skill reads
+                  from a shared course folder that stores unit requirements,
+                  assignments, feedback and results across sessions.
+                </p>
+                <p class="small proj-desc">
+                  I separated instruction, assessment and code review into
+                  distinct roles. When a submission needs revision, the teacher
+                  provides targeted practice, the tutor reassesses the relevant
+                  skill and the editor reviews the updated code.
+                </p>
+                <p class="small proj-desc">
+                  I tested this revision cycle in fresh sessions with persistent
+                  memory disabled and simulated learner responses. The checks
+                  covered role transitions and saved records. Learning outcomes
+                  were outside the scope of these tests.
                 </p>
                 <a
                   href="https://github.com/lonlydwolf/skills/blob/main/skills/faculty/docs/CHECKS.md"
@@ -231,13 +242,11 @@
                   </div>
                 </div>
                 <p class="small flex-grow-1 proj-desc">
-                  A Go CLI for managing a local personal Homebrew tap, built
-                  through a deliberate solo development workflow. It is in early
-                  development: the first command, <span
-                  class="font-monospace">inspect</span>, validates a GitHub
-                  repository URL offline and prints its owner and name as JSON.
-                  Release discovery and formula management are planned but not
-                  built yet.
+                  A Go CLI for managing a personal Homebrew tap.
+                  <code>inspect</code> parses a GitHub URL offline and returns
+                  the owner, repository name and canonical URL as JSON.
+                  <code>create</code> sets up a local tap directory.
+                  Formula and cask management are still planned.
                 </p>
 
                 <div class="mt-4">
@@ -342,7 +351,7 @@
         <!-- Educational & First-Principles Projects-->
         <div class="row g-4">
           <!-- GeminiSensei -->
-          <div class="col-md-6">
+          <div class="col-md-6" id="geminisensei">
             <div class="card h-100 proj-card p-4">
               <div class="card-body d-flex flex-column p-0">
                 <div

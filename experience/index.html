@@ -9,13 +9,13 @@
 
     <meta
       name="description"
-      content="Ahmad Mollaei's work experience: automotive diagnostics at Nile Garage, co-founding Yonko Global Forwarding, and logistics and purchasing roles at Natureland and Afrah Al-Khaleej."
+      content="Ahmad Mollaei's work experience: independent software development and AI consulting, automotive diagnostics, freight forwarding and logistics."
     />
 
     <meta property="og:title" content="Experience | Ahmad Mollaei" />
     <meta
       property="og:description"
-      content="Automotive diagnostics, a freight forwarding startup, and logistics and purchasing roles."
+      content="Independent software development and AI consulting, following work in automotive diagnostics and logistics."
     />
     <meta property="og:url" content="https://ahmadmollaei.dev/experience/" />
     <meta property="og:type" content="website" />
@@ -118,13 +118,26 @@
             >
               <button
                 class="nav-link active font-monospace text-start py-3 px-4 small"
+                id="job-independent-tab"
+                data-bs-toggle="pill"
+                data-bs-target="#job-independent"
+                type="button"
+                role="tab"
+                aria-controls="job-independent"
+                aria-selected="true"
+              >
+                Independent
+              </button>
+
+              <button
+                class="nav-link font-monospace text-start py-3 px-4 small"
                 id="job-nile-tab"
                 data-bs-toggle="pill"
                 data-bs-target="#job-nile"
                 type="button"
                 role="tab"
                 aria-controls="job-nile"
-                aria-selected="true"
+                aria-selected="false"
               >
                 Nile Garage
               </button>
@@ -173,20 +186,52 @@
           <!-- Right Column: Tab Content -->
           <div class="col-md-9 ps-md-5">
             <div class="tab-content">
-              <!-- Nile Garage-->
               <div
                 class="tab-pane fade show active"
+                id="job-independent"
+                role="tabpanel"
+                tabindex="0"
+                aria-labelledby="job-independent-tab"
+              >
+                <h3 class="fw-bold h5 exp-job-title">
+                  Independent Software Developer &amp; AI Consultant
+                  <span class="exp-company">@ Self-employed</span>
+                </h3>
+                <p class="font-monospace exp-date small mb-4">
+                  Jan 2026 - Present
+                </p>
+                <ul class="ps-0">
+                  <li class="mb-3">
+                    I build <a class="exp-company" href="/projects/#faculty">Faculty</a>,
+                    a set of AI tools for learning programming. Separate roles
+                    guide practice and assess what a learner can do independently.
+                  </li>
+                  <li class="mb-3">
+                    I test how those roles pass work between sessions, including
+                    what happens when an assessment sends a learner back for
+                    more practice.
+                  </li>
+                  <li class="mb-3">
+                    I advise companies on where AI can help with daily tasks
+                    and when a simpler script or process change would suffice.
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Nile Garage-->
+              <div
+                class="tab-pane fade"
                 id="job-nile"
                 role="tabpanel"
                 tabindex="0"
                 aria-labelledby="job-nile-tab"
               >
                 <h3 class="fw-bold h5 exp-job-title">
-                  Computer Diagnostic & Electric Specialist
+                  Computer Diagnostics, Tuning &amp; Electrical Specialist
                   <span class="exp-company">@ Nile Garage</span>
                 </h3>
                 <p class="font-monospace exp-date small mb-4">
-                  Jan 2024 - Present
+                  Jan 2024 - Dec 2025
                 </p>
                 <ul class="ps-0">
                   <li class="mb-3">
@@ -217,7 +262,7 @@
               >
                 <h3 class="fw-bold h5 exp-job-title">
                   CEO & Co-founder
-                  <span class="exp-company">@ Yonko Global Forwarding</span>
+                  <span class="exp-company">@ Yonko Global Forwarding Company</span>
                 </h3>
                 <p class="font-monospace exp-date small mb-4">
                   Sep 2022 - Dec 2023
